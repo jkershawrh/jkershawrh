@@ -2,7 +2,7 @@
 
 # Governed AI on Red Hat + Intel
 
-### Provable trust. On your infrastructure. With Intel inside.
+### Provable governance. On your infrastructure. With Intel inside.
 
 [![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)](https://www.redhat.com)
 [![Intel](https://img.shields.io/badge/Intel-0071C5?style=for-the-badge&logo=intel&logoColor=white)](https://www.intel.com)
@@ -36,8 +36,8 @@ flowchart LR
 
 ---
 
-### 1 — 🏛️ Core Flagship — Governed Inference Platform
-*One deploy. Every agent consumes via MCP. Route → Price → Prove.*
+### 1 — 🏛️ Core Flagship — Governed Platform
+*Verifiable execution + tamper-evident proof — one-command on OpenShift, consumed via MCP. Agents propose; the platform governs.*
 
 <p>
 
@@ -49,15 +49,15 @@ flowchart LR
 
 | Repo | What it is | Stack |
 | :--- | :--- | :--- |
-| [**`governed-ai-platform`**](https://github.com/jkershawrh/governed-ai-platform) | One-command platform — VERGE + ARE + Postgres + Kafka on OpenShift (MCP gateway) | `VERGE` · `ARE` · `Postgres` |
+| [**`governed-ai-platform`**](https://github.com/jkershawrh/governed-ai-platform) | One-command deployment — VERGE + ARE + PostgreSQL on OpenShift (MCP gateway, Kafka optional) | `VERGE` · `ARE` · `Postgres` |
 | [**`are-immutable-ledger`**](https://github.com/jkershawrh/are-immutable-ledger) | Immutable hash-chain + portable proof receipts | `Rust` · `gRPC` · `116 tests` |
 | [**`gcl-oss`**](https://github.com/jkershawrh/gcl-oss) | Proposal-only governance contracts — agents propose, never act directly | `Python` · `CloudEvents` |
 | [**`guardian`**](https://github.com/jkershawrh/guardian) | External Rust safety sidecar — OPA + MCP tool gating + audit log | `Rust` · `OPA` |
 | [**`verge`**](https://github.com/jkershawrh/verge) · [`verge-docs`](https://github.com/jkershawrh/verge-docs) | Verified Execution & Recursive Graph Evolution | `Substrate` |
-| [**`governed-agent-fabric`**](https://github.com/jkershawrh/governed-agent-fabric) | Workload qualification testbed | `OpenShift` |
+| [**`governed-agent-fabric`**](https://github.com/jkershawrh/governed-agent-fabric) | Red Hat-grounded workload qualification + governed execution testbed | `OpenShift` |
 | [**`agent-passport`**](https://github.com/jkershawrh/agent-passport) | Scoped, short-lived, revocable credentials for agents | `Go` · `HMAC` |
 
-> 🎓 Demo: **Lives in Launchpad now** → [`governed-inference-lab`](https://github.com/jkershawrh/governed-inference-lab) (75min — composes semantic-routing + token-cost + evidence-gate). See [Launchpad](#3--intel-flightpath--launchpad) below.
+> 🎓 This platform is *demonstrated* by → [**`governed-inference-lab`**](https://github.com/jkershawrh/governed-inference-lab) (75min, in [Launchpad](#3--intel-flightpath--launchpad)): Route → Price → Prove — composes `semantic-routing` + `token-cost` + `evidence-gate`.
 
 ---
 
@@ -90,7 +90,7 @@ flowchart LR
 ---
 
 ### 3 — 🎓 Intel Flightpath / Launchpad
-*Red Hat + Intel enablement — Sovereign + Virt + Agentic labs on **Xeon 6 / Gaudi 3 + OpenShift**. Intel mirrors; you own the source.*
+*Red Hat + Intel enablement — Sovereign + Virt + Agentic labs on **Xeon 6 / Gaudi 3 + OpenShift**. Intel runs its own Launchpad instance; this is your Flightpath-tracked source (Intel mirrors `governed-inference-lab`).*
 
 <p>
 
