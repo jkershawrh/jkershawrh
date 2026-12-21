@@ -1,79 +1,223 @@
-# jkershawrh — Governed AI on Red Hat + Intel
+<div align="center">
 
-**7 groups, 1 namespace.** `jkershawrh` hosts Red Hat AI Quickstarts, Intel Flightpath/Launchpad labs, robotics/physical-AI, and OSS foundations that compose into provable governance on OpenShift.
+# Governed AI on Red Hat + Intel
 
-> **All groups are logical (GitHub Lists + topics).** No URLs changed — `github.com/jkershawrh/<repo>` is canonical. See [Reorg notes](#reorg-notes).
+### Provable trust. On your infrastructure. With Intel inside.
+
+[![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)](https://www.redhat.com)
+[![Intel](https://img.shields.io/badge/Intel-0071C5?style=for-the-badge&logo=intel&logoColor=white)](https://www.intel.com)
+[![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)](https://www.redhat.com/en/technologies/cloud-computing/openshift)
+[![Launchpad](https://img.shields.io/badge/Launchpad-Flightpath-00A4CC?style=for-the-badge)](https://github.com/jkershawrh/launchpad)
+
+**7 portfolios · 1 namespace · 0 broken URLs**
+
+`jkershawrh` organizes 159 repos into: **Platform → Quickstarts → Launchpad Labs → Robotics → OSS → Showrooms → Research**
+
+[🚀 Quickstarts](#2--red-hat-ai-quickstarts) · [🎓 Launchpad Labs](#3--intel-flightpath--launchpad) · [🤖 Robotics](#4--robotics--physical-ai) · [🔓 OSS](#5--oss-foundations) · [🏭 Showrooms](#6--showroom-factory-rhdp)
+
+</div>
 
 ---
 
-### 1 — Core Flagship — Governed Inference Platform
-*One deploy. Route → Price → Prove. Every agent consumes via MCP.*
+> **How this profile works:** This reorg is *logical* (topics + Lists) — no repo was renamed or moved, so every `github.com/jkershawrh/<repo>` URL still works. See [Reorg notes](#-reorg-notes) at bottom.
+
+### Map
+
+```mermaid
+flowchart LR
+  A[🏛️ Flagship<br/>VERGE+ARE] --> B[🚀 Quickstarts<br/>11 atomic<br/>docs.redhat.com]
+  B --> C[🎓 Launchpad<br/>Sovereign/Virt/Agentic<br/>+ governed-inference-lab]
+  C --> D[🤖 Robotics<br/>Abacaba/AERIS/EVY]
+  A --> E[🔓 OSS<br/>ledger/guardian/cascade]
+  B --> F[🏭 Showroom<br/>RHDP factory]
+  E -.-> G[🧪 Research]
+  D -.-> G
+```
+
+---
+
+### 1 — 🏛️ Core Flagship — Governed Inference Platform
+*One deploy. Every agent consumes via MCP. Route → Price → Prove.*
+
+<p>
+
+[![Platform](https://img.shields.io/badge/governed--ai--platform-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)](https://github.com/jkershawrh/governed-ai-platform)
+[![Ledger](https://img.shields.io/badge/are--immutable--ledger-Rust-CE422B?style=flat-square&logo=rust&logoColor=white)](https://github.com/jkershawrh/are-immutable-ledger)
+[![GCL](https://img.shields.io/badge/gcl--oss-governance-00A4CC?style=flat-square)](https://github.com/jkershawrh/gcl-oss)
+
+</p>
+
+| Repo | What it is | Stack |
+| :--- | :--- | :--- |
+| [**`governed-ai-platform`**](https://github.com/jkershawrh/governed-ai-platform) | One-command platform — VERGE + ARE + Postgres + Kafka on OpenShift (MCP gateway) | `VERGE` · `ARE` · `Postgres` |
+| [**`are-immutable-ledger`**](https://github.com/jkershawrh/are-immutable-ledger) | Immutable hash-chain + portable proof receipts | `Rust` · `gRPC` · `116 tests` |
+| [**`gcl-oss`**](https://github.com/jkershawrh/gcl-oss) | Proposal-only governance contracts — agents propose, never act directly | `Python` · `CloudEvents` |
+| [**`guardian`**](https://github.com/jkershawrh/guardian) | External Rust safety sidecar — OPA + MCP tool gating + audit log | `Rust` · `OPA` |
+| [**`verge`**](https://github.com/jkershawrh/verge) · [`verge-docs`](https://github.com/jkershawrh/verge-docs) | Verified Execution & Recursive Graph Evolution | `Substrate` |
+| [**`governed-agent-fabric`**](https://github.com/jkershawrh/governed-agent-fabric) | Workload qualification testbed | `OpenShift` |
+| [**`agent-passport`**](https://github.com/jkershawrh/agent-passport) | Scoped, short-lived, revocable credentials for agents | `Go` · `HMAC` |
+
+> 🎓 Demo: **Lives in Launchpad now** → [`governed-inference-lab`](https://github.com/jkershawrh/governed-inference-lab) (75min — composes semantic-routing + token-cost + evidence-gate). See [Launchpad](#3--intel-flightpath--launchpad) below.
+
+---
+
+### 2 — 🚀 Red Hat AI Quickstarts
+*Atomic. Productized. Published to **[docs.redhat.com/learn/ai-quickstarts](https://www.docs.redhat.com/learn/ai-quickstarts)** via `ai-quickstart-pub`.*
+
+<p>
+
+[![Quickstarts](https://img.shields.io/badge/RH_AI-Quickstarts-EE0000?style=flat-square&logo=redhat&logoColor=white)](https://www.docs.redhat.com/learn/ai-quickstarts)
+[![Catalog](https://img.shields.io/badge/Catalog-rhpds%2Fshowroom-00A4CC?style=flat-square)](https://github.com/rhpds/showroom)
+
+</p>
+
+| Quickstart | One-liner |
+| :--- | :--- |
+| [`semantic-routing-quickstart`](https://github.com/jkershawrh/semantic-routing-quickstart) | Route every request to the right model by content — no app changes |
+| [`token-cost-accounting-quickstart`](https://github.com/jkershawrh/token-cost-accounting-quickstart) | Meter & budget-guard every inference call (FinOps) |
+| [`evidence-gate-quickstart`](https://github.com/jkershawrh/evidence-gate-quickstart) | Claims declare their bar *before* measurement — falsification sticks |
+| [`agent-authority-quickstart`](https://github.com/jkershawrh/agent-authority-quickstart) | T0 probation → T3 autonomous with HITL |
+| [`agent-passport-quickstart`](https://github.com/jkershawrh/agent-passport-quickstart) | Credentials that expire *before* they leak |
+| [`key-broker-quickstart`](https://github.com/jkershawrh/key-broker-quickstart) | Kill the long-lived API key — short-lived scoped broker keys |
+| [`key-usage-anomaly-quickstart`](https://github.com/jkershawrh/key-usage-anomaly-quickstart) | Detect leaked credential replay (idle/new-source/velocity) |
+| [`value-evidence-quickstart`](https://github.com/jkershawrh/value-evidence-quickstart) | Only ROI with baseline + counterfactual + cost-to-realize reaches the portfolio |
+| [`credential-lease-quickstart`](https://github.com/jkershawrh/credential-lease-quickstart) | Short-lived credential leases |
+| [`are-ledger-quickstart`](https://github.com/jkershawrh/are-ledger-quickstart) | Prove what your agents did — export & verify offline in 5min |
+| [`solution-advisor-quickstart`](https://github.com/jkershawrh/solution-advisor-quickstart) | Draft retail AI architectures from workload requirements |
+
+**Publisher:** [`ai-quickstart-pub`](https://github.com/jkershawrh/ai-quickstart-pub) · [`quickstart-intake`](https://github.com/jkershawrh/quickstart-intake) · [`quickstart-onboard`](https://github.com/jkershawrh/quickstart-onboard)
+
+---
+
+### 3 — 🎓 Intel Flightpath / Launchpad
+*Red Hat + Intel enablement — Sovereign + Virt + Agentic labs on **Xeon 6 / Gaudi 3 + OpenShift**. Intel mirrors; you own the source.*
+
+<p>
+
+[![Flightpath](https://img.shields.io/badge/Flightpath-Intel-0071C5?style=flat-square&logo=intel&logoColor=white)](https://github.com/jkershawrh/intel-ai-launchpad)
+[![Launchpad](https://img.shields.io/badge/Launchpad-Public-00A4CC?style=flat-square)](https://github.com/jkershawrh/launchpad)
+[![Gaudi 3](https://img.shields.io/badge/Gaudi_3-0071C5?style=flat-square)](https://github.com/jkershawrh/launchpad)
+
+</p>
+
+| Repo | Track | Visibility |
+| :--- | :--- | :--- |
+| [**`intel-ai-launchpad`**](https://github.com/jkershawrh/intel-ai-launchpad) | PRIVATE roadmap + evidence — *source of truth* (Intel mirrors) | `PRIVATE` |
+| [**`launchpad`**](https://github.com/jkershawrh/launchpad) | PUBLIC Gaudi 3 demo platform — one-click partner demos | `PUBLIC` |
+| [**`governed-inference-lab`**](https://github.com/jkershawrh/governed-inference-lab) | ⭐ **Launchpad Lab (75min): Route, Price, Prove** — semantic-routing + token-cost + evidence-gate | `PUBLIC` |
+| [**`sovereign-ai-lab`**](https://github.com/jkershawrh/sovereign-ai-lab) | 7-layer sovereign AI reference (TDX proof chain) | `PUBLIC` |
+| `sovereign-ai-101` · `201` · `301` · `401` · `501` | Progressive learning path 101→501 | `PUBLIC` |
+| `virtualization-ai-foundations` · `201` · `301` · `401` · `501` | Hybrid VM + AI on OpenShift Virtualization + Intel | `PUBLIC` |
+| `agentic-ai-101` · `601` · `agentic-scale-501` | Governed agentic workflows + earned authority | `PUBLIC` |
+| [`intel-xeon6-ai-agent-201`](https://github.com/jkershawrh/intel-xeon6-ai-agent-201) | Xeon 6 201 lab (canonical showroom source) | `PUBLIC` |
+| [`ai-portfolio`](https://github.com/jkershawrh/ai-portfolio) | 8-layer stack map + hyperscaler comparison | `PUBLIC` |
+| `ocp-virt-roadshow-2026-showroom` | OCP Virt roadshow (4.21) | `PUBLIC`+`PRIVATE` |
+
+> All Flightpath repos are tagged `flightpath` + `launchpad-lab` — filter by topic to see just Intel work.
+
+---
+
+### 4 — 🤖 Robotics & Physical AI
+*Red Hat-primary, Intel-focused autonomy. Frozen contracts + simulator proof → hardware handoff.*
+
+<p>
+
+[![Robotics](https://img.shields.io/badge/Robotics-Physical_AI-333333?style=flat-square&logo=ros&logoColor=white)](https://github.com/jkershawrh/physical-ai-autonomy)
+[![AERIS](https://img.shields.io/badge/AERIS-Aerospace-0071C5?style=flat-square)](https://github.com/jkershawrh/aeris)
+[![Abacaba](https://img.shields.io/badge/Abacaba-Autonomy-00A4CC?style=flat-square)](https://github.com/jkershawrh/abacaba)
+
+</p>
 
 | Repo | Role |
 | :--- | :--- |
-| [`governed-ai-platform`](https://github.com/jkershawrh/governed-ai-platform) | One-command VERGE + ARE + Postgres + Kafka on OpenShift (MCP gateway) |
-| [`are-immutable-ledger`](https://github.com/jkershawrh/are-immutable-ledger) | Immutable hash-chain + proof receipts (Rust) |
-| [`gcl-oss`](https://github.com/jkershawrh/gcl-oss) | Proposal-only governance contracts |
-| [`guardian`](https://github.com/jkershawrh/guardian) | Rust OPA sidecar — policy + MCP gating |
-| [`verge`](https://github.com/jkershawrh/verge) + [`verge-docs`](https://github.com/jkershawrh/verge-docs) | Verified execution substrate |
-| [`governed-agent-fabric`](https://github.com/jkershawrh/governed-agent-fabric) | Workload qualification testbed |
-| [`agent-passport`](https://github.com/jkershawrh/agent-passport) | Scoped, short-lived, revocable agent credentials (Go) |
+| [`physical-ai-autonomy`](https://github.com/jkershawrh/physical-ai-autonomy) | 🧊 Frozen contracts + acceptance evidence + OpenCode handoff |
+| [`physical-ai-autonomy-impl`](https://github.com/jkershawrh/physical-ai-autonomy-impl) | SIM01 integration (I1-I5 impl) |
+| `abacaba` · `abacaba-autonomy` · `abacaba-cell` | Autonomy SIM family |
+| [`aeris`](https://github.com/jkershawrh/aeris) | Rust aerospace inspection — cinematic robotics + synthetic proof |
+| [`evy-aeris-edge-actions`](https://github.com/jkershawrh/evy-aeris-edge-actions) | EVY×AERIS — simulator fault controls + Intel/Red Hat handoff |
+| [`fleet-lifecycle`](https://github.com/jkershawrh/fleet-lifecycle) | Fleet control plane (G0-G6 gates; G3 in eval) |
+| [`from-change-to-work`](https://github.com/jkershawrh/from-change-to-work) | Robotics capability delivery demo + dashboard |
+| `solstice` · `napkin` · `fleet-llm-d` | Companion / edge runtime |
 
-Composed lab: [`governed-inference-lab`](https://github.com/jkershawrh/governed-inference-lab) lives in **Launchpad** (below) — it demonstrates this platform end-to-end.
-
-### 2 — Red Hat AI Quickstarts (docs.redhat.com/learn/ai-quickstarts)
-*Atomic, productized quickstarts. Each is an `ai-quickstart-pub` publish candidate.*
-
-`semantic-routing-quickstart` · `token-cost-accounting-quickstart` · `evidence-gate-quickstart` · `agent-authority-quickstart` · `agent-passport-quickstart` · `key-broker-quickstart` · `key-usage-anomaly-quickstart` · `value-evidence-quickstart` · `credential-lease-quickstart` · `are-ledger-quickstart` · `solution-advisor-quickstart` · `agent-reliability-quickstart`
-
-Tooling: [`ai-quickstart-pub`](https://github.com/jkershawrh/ai-quickstart-pub) · [`quickstart-intake`](https://github.com/jkershawrh/quickstart-intake) · [`quickstart-onboard`](https://github.com/jkershawrh/quickstart-onboard)
-
-### 3 — Intel Flightpath / Launchpad — Learning Paths & Labs ★
-*Red Hat + Intel enablement. Sovereign + Virt + Agentic learning experiences that run on Xeon 6 / Gaudi 3 + OpenShift.*
-
-| Repo | Track |
-| :--- | :--- |
-| [`intel-ai-launchpad`](https://github.com/jkershawrh/intel-ai-launchpad) | **PRIVATE** product roadmap + evidence (source of truth; Intel mirrors) |
-| [`launchpad`](https://github.com/jkershawrh/launchpad) | **PUBLIC** Gaudi 3 demo platform — one-click partner demos |
-| [`governed-inference-lab`](https://github.com/jkershawrh/governed-inference-lab) | **Launchpad Lab (75min):** Route, Price, Prove — composes `semantic-routing` + `token-cost` + `evidence-gate` on execution cluster |
-| [`sovereign-ai-lab`](https://github.com/jkershawrh/sovereign-ai-lab) | 7-layer sovereign AI reference (TDX proof chain) |
-| `sovereign-ai-101`/`201`/`301`/`401`/`501` | Progressive learning path (101 → 501) |
-| `virtualization-ai-foundations`/`201`/`301`/`401`/`501` | Virt + AI on OpenShift Virtualization + Intel |
-| `agentic-ai-101`/`601` + `agentic-scale-501` | Governed agentic workflows + earned authority |
-| [`intel-xeon6-ai-agent-201`](https://github.com/jkershawrh/intel-xeon6-ai-agent-201) | Xeon 6 201 lab (canonical showroom source) |
-| [`ai-portfolio`](https://github.com/jkershawrh/ai-portfolio) | 8-layer stack map + hyperscaler comparison |
-| `ocp-virt-roadshow-2026-showroom` | OCP Virt roadshow (4.21) |
-
-### 4 — Robotics & Physical AI — Abacaba / AERIS / EVY
-*Red Hat-primary, Intel-focused autonomy. Frozen contracts + simulator proof → hardware handoff.*
-
-`physical-ai-autonomy` (frozen spec) · `physical-ai-autonomy-impl` (SIM01 I1-I5) · `abacaba` · `abacaba-autonomy` · `abacaba-cell` · `aeris` (Rust aerospace demo) · `evy-aeris-edge-actions` (EVY×AERIS) · `fleet-lifecycle` (G0-G6 gates) · `from-change-to-work` · `fleet-llm-d` · `solstice` · `napkin`
-
-### 5 — OSS Foundations
-*Forkable, independently versioned. Proves governance, compression, trust.*
-
-`are-immutable-ledger` · `gcl-oss` · `guardian` · `geolux-agentic-signature-compromise-drift` · `cascade-compression` · `agentic-memory-cascade` · `sdavl-inference-pool` · `slo-sli-automation` · `shared-enterprise-memory` · `verge` · `synthetic-maas` · `triforce` · `deepfield-*` · `llm-d-*` · `edge-inference-at-scale`
-
-### 6 — Showroom Factory (RHDP)
-*The factory that turns quickstarts into RHDP guided labs. Don't confuse with the quickstarts themselves.*
-
-Factory: [`praxis-lab`](https://github.com/jkershawrh/praxis-lab) · `rhdp-ai-layer` · `quickstart-factory` · `quickstart-to-showroom` · `platform-dashboard`
-
-Labs: `showroom-RAG` · `showroom-praxis-ai-gateway` · `showroom-predictive-observability` · `showroom-llm-cpu-serving` · `showroom-vllm-tool-calling` + stubs (see archive list below)
-
-### 7 — Research Incubator + Personal
-*Hidden from default search. Not deleted.*
-
-**Incubator:** 40 private `ai-quickstart` stubs from 2026-07-10 (e.g. `confidential-ai-inference`, `cost-aware-request-routing`, `llm-adversarial-falsification`, `hardware-tiered-agent-swarm` …) — tracked in [`research-spine`](https://github.com/jkershawrh/research-spine).
-
-**Personal:** [`arf`](https://github.com/jkershawrh/arf) / `arf-away` · `cognitive-overdrive` (+ public `cognitive-overdrive-framework`) · `governed-quant` · `chip-research-flywheel` · `cascade-production-proof`
+> Tagged `robotics` + `physical-ai` — easy to separate from AI labs.
 
 ---
 
-### Pinned (profile)
+### 5 — 🔓 OSS Foundations
+*Forkable. Independently versioned. Proves governance, compression, trust.*
+
+<p>
+
+[![OSS](https://img.shields.io/badge/OSS-Open_Source-00AA00?style=flat-square&logo=opensourceinitiative&logoColor=white)](https://github.com/jkershawrh/are-immutable-ledger)
+[![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)](https://github.com/jkershawrh/guardian)
+
+</p>
+
+| Repo | Proof |
+| :--- | :--- |
+| [`are-immutable-ledger`](https://github.com/jkershawrh/are-immutable-ledger) | Hash-chain, proof receipts — 116 tests |
+| [`gcl-oss`](https://github.com/jkershawrh/gcl-oss) | Policy-as-code governance |
+| [`guardian`](https://github.com/jkershawrh/guardian) | OPA sidecar (fork preserved) |
+| [`cascade-compression`](https://github.com/jkershawrh/cascade-compression) | Cut LLM cost — 82-99% signals never touch a model |
+| [`agentic-memory-cascade`](https://github.com/jkershawrh/agentic-memory-cascade) | Governed institutional memory |
+| [`sdavl-inference-pool`](https://github.com/jkershawrh/sdavl-inference-pool) | Evidence-gated workload routing |
+| [`slo-sli-automation`](https://github.com/jkershawrh/slo-sli-automation) | Prometheus/Thanos SLO drift detector |
+| `shared-enterprise-memory` · `verge` · `synthetic-maas` · `triforce` · `deepfield-*` | Memory, substrate, fleet signal intelligence |
+
+---
+
+### 6 — 🏭 Showroom Factory (RHDP)
+*The factory that **turns quickstarts into RHDP guided labs**. Don't confuse with the quickstarts themselves.*
+
+| Layer | Repos |
+| :--- | :--- |
+| **Factory** | [`praxis-lab`](https://github.com/jkershawrh/praxis-lab) · `rhdp-ai-layer` · `quickstart-factory` · `quickstart-to-showroom` · `platform-dashboard` |
+| **Shipped labs** | `showroom-RAG` · `showroom-praxis-ai-gateway` · `showroom-predictive-observability` · `showroom-llm-cpu-serving` · `showroom-vllm-tool-calling` |
+| **Archived stubs** | `showroom-agent-authority` · `showroom-agent-passport` · `showroom-evidence-gate` · `showroom-key-broker` · `showroom-semantic-routing` · `showroom-token-cost` (empty `description:""` — archived, restorable) |
+
+---
+
+### 7 — 🧪 Research Incubator + Personal
+*Hidden from default view. Not deleted — incubator work is tracked, personal stays personal.*
+
+<details>
+<summary><b>Incubator — 40 private quickstart stubs (2026-07-10)</b> — click to expand</summary>
+
+`agent-certification-battery` · `confidential-ai-inference` · `cost-aware-request-routing` · `cpu-model-optimization-benchmark` · `disaggregated-inference-scheduler` · `hardware-tiered-agent-swarm` · `hypothesis-driven-reasoning` · `inference-anomaly-detector` · `llm-adversarial-falsification` · `llm-stability-scoring` · `mcp-federated-tools` · `multimodal-evidence-classifier` · `three-tier-classification-cascade` … *(full list in [`research-spine`](https://github.com/jkershawrh/research-spine))*
+
+Tagged `incubator` + `work-in-progress` · Chip: `chip-research-flywheel` · `governed-evidence` · `governed-quant`
+
+</details>
+
+<details>
+<summary><b>Personal — arf! & Cognitive Overdrive</b></summary>
+
+[`arf`](https://github.com/jkershawrh/arf) / `arf-away` · `cognitive-overdrive` (+ public [`cognitive-overdrive-framework`](https://github.com/jkershawrh/cognitive-overdrive-framework)) · `cascade-production-proof` · `cascade-flightpath-lab`
+
+</details>
+
+---
+
+<div align="center">
+
+### 📌 Pinned
+
 `launchpad` · `sovereign-ai-lab` · `are-immutable-ledger` · `gcl-oss` · `verge` · `governed-ai-platform`
 
-### Reorg notes
-- **URLs unchanged.** Reorg uses GitHub Lists + topics. `governed-inference-lab` is logically in Launchpad but physically at `github.com/jkershawrh/governed-inference-lab` — Intel mirrors/forks rather than a transfer, so `ai-quickstart-pub` and RHDP links keep working.
-- **Topics:** `rh-ai-quickstart` · `launchpad-lab` · `flightpath` · `sovereign-ai` · `robotics` · `oss` · `incubator` · `intel`
-- **Archive candidates (empty stubs):** `showroom-agent-authority`, `showroom-agent-passport`, `showroom-evidence-gate`, `showroom-key-broker`, `showroom-semantic-routing`, `showroom-token-cost` (all `description:""`), plus `cascade-platform-ops`, `eval-cards` — archived in this reorg, not deleted (restorable, URLs redirect).
+*Set via Profile → Customize your pins (API pinning is deprecated)*
+
+</div>
+
+---
+
+### 🗂️ Reorg notes
+
+- **URLs unchanged.** Reorg is logical (topics + Lists). `governed-inference-lab` is *logically* in Launchpad but *physically* at `github.com/jkershawrh/governed-inference-lab` — Intel mirrors/forks; no transfer, so `ai-quickstart-pub` + RHDP links keep working.
+- **Topics to filter:** `rh-ai-quickstart` · `launchpad-lab` · `flightpath` · `sovereign-ai` · `robotics` · `oss` · `incubator` · `intel`
+- **Archived (restorable):** 6 empty showroom stubs — `showroom-agent-authority`, `showroom-agent-passport`, `showroom-evidence-gate`, `showroom-key-broker`, `showroom-semantic-routing`, `showroom-token-cost`
+
+<div align="center">
+
+*Built with ❤️ on Red Hat OpenShift + Intel Xeon/Gaudi · Questions? Open an issue in [`launchpad`](https://github.com/jkershawrh/launchpad) or [`intel-ai-launchpad`](https://github.com/jkershawrh/intel-ai-launchpad)*
+
+</div>
