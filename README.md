@@ -21,18 +21,14 @@
 
 > **How this profile works:** This reorg is *logical* (topics + Lists) — no repo was renamed or moved, so every `github.com/jkershawrh/<repo>` URL still works. See [Reorg notes](#-reorg-notes) at bottom.
 
-### Map
+### Map — 7 portfolios
 
-```mermaid
-flowchart LR
-  A[🏛️ Flagship<br/>VERGE+ARE] --> B[🚀 Quickstarts<br/>11 atomic<br/>docs.redhat.com]
-  B --> C[🎓 Launchpad<br/>Sovereign/Virt/Agentic<br/>+ governed-inference-lab]
-  C --> D[🤖 Robotics<br/>Abacaba/AERIS/EVY]
-  A --> E[🔓 OSS<br/>ledger/guardian/cascade]
-  B --> F[🏭 Showroom<br/>RHDP factory]
-  E -.-> G[🧪 Research]
-  D -.-> G
-```
+|  |  |  |  |
+| :---: | :---: | :---: | :---: |
+| 🏛️ **Flagship**<br/>VERGE+ARE+Guardian | 🚀 **Quickstarts**<br/>11 atomic → docs.redhat.com | 🎓 **Launchpad**<br/>Sovereign/Virt/Agentic + `governed-inference-lab` | 🤖 **Robotics**<br/>Abacaba/AERIS/EVY |
+| 🔓 **OSS**<br/>ledger/cascade/verge | 🏭 **Showroom**<br/>RHDP factory | 🧪 **Research**<br/>incubator + chip | |
+
+> *Flagship governs → Quickstarts prove → Launchpad teaches → Robotics extends → OSS hardens → Showroom delivers.*
 
 ---
 
@@ -137,7 +133,7 @@ flowchart LR
 | [`evy-aeris-edge-actions`](https://github.com/jkershawrh/evy-aeris-edge-actions) | EVY×AERIS — simulator fault controls + Intel/Red Hat handoff |
 | [`fleet-lifecycle`](https://github.com/jkershawrh/fleet-lifecycle) | Fleet control plane (G0-G6 gates; G3 in eval) |
 | [`from-change-to-work`](https://github.com/jkershawrh/from-change-to-work) | Robotics capability delivery demo + dashboard |
-| `solstice` · `napkin` · `fleet-llm-d` | Companion / edge runtime |
+| ~~`solstice`~~ · ~~`fleet-llm-d`~~ | *archived — `fleet-llm-d` canonical is `llm-d-fleet`; `solstice` archived with it* |
 
 > Tagged `robotics` + `physical-ai` — easy to separate from AI labs.
 
@@ -158,7 +154,9 @@ flowchart LR
 | [`are-immutable-ledger`](https://github.com/jkershawrh/are-immutable-ledger) | Hash-chain, proof receipts — 116 tests |
 | [`gcl-oss`](https://github.com/jkershawrh/gcl-oss) | Policy-as-code governance |
 | [`guardian`](https://github.com/jkershawrh/guardian) | OPA sidecar (fork preserved) |
-| [`cascade-compression`](https://github.com/jkershawrh/cascade-compression) | Cut LLM cost — 82-99% signals never touch a model |
+| [`cascade-compression`](https://github.com/jkershawrh/cascade-compression) | OSS — Cut LLM cost — 82-99% signals never touch a model |
+| [`cascade-production-proof`](https://github.com/jkershawrh/cascade-production-proof) | Proof layer — self-tuning compression with institutional memory (private) |
+| [`cascade-flightpath-lab`](https://github.com/jkershawrh/cascade-flightpath-lab) | Flightpath proof — Kafka + cross-corpus measurement for Cascade/GCL/ledger (private) |
 | [`agentic-memory-cascade`](https://github.com/jkershawrh/agentic-memory-cascade) | Governed institutional memory |
 | [`sdavl-inference-pool`](https://github.com/jkershawrh/sdavl-inference-pool) | Evidence-gated workload routing |
 | [`slo-sli-automation`](https://github.com/jkershawrh/slo-sli-automation) | Prometheus/Thanos SLO drift detector |
@@ -167,7 +165,7 @@ flowchart LR
 ---
 
 ### 6 — 🏭 Showroom Factory (RHDP)
-*The factory that **turns quickstarts into RHDP guided labs**. Don't confuse with the quickstarts themselves.*
+*The factory that **turns quickstarts into RHDP guided labs** — not to be confused with the OSS above (those are truly OSS, independently versioned).*
 
 | Layer | Repos |
 | :--- | :--- |
@@ -192,7 +190,7 @@ Tagged `incubator` + `work-in-progress` · Chip: `chip-research-flywheel` · `go
 <details>
 <summary><b>Personal — arf! & Cognitive Overdrive</b></summary>
 
-[`arf`](https://github.com/jkershawrh/arf) / `arf-away` · `cognitive-overdrive` (+ public [`cognitive-overdrive-framework`](https://github.com/jkershawrh/cognitive-overdrive-framework)) · `cascade-production-proof` · `cascade-flightpath-lab`
+[`arf`](https://github.com/jkershawrh/arf) / `arf-away` · `cognitive-overdrive` (+ public [`cognitive-overdrive-framework`](https://github.com/jkershawrh/cognitive-overdrive-framework)) · `napkin` *(personal sketchpad)*
 
 </details>
 
