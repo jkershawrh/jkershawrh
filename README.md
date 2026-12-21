@@ -105,13 +105,13 @@ flowchart LR
 | [**`intel-ai-launchpad`**](https://github.com/jkershawrh/intel-ai-launchpad) | PRIVATE roadmap + evidence — *source of truth* (Intel mirrors) | `PRIVATE` |
 | [**`launchpad`**](https://github.com/jkershawrh/launchpad) | PUBLIC Gaudi 3 demo platform — one-click partner demos | `PUBLIC` |
 | [**`governed-inference-lab`**](https://github.com/jkershawrh/governed-inference-lab) | ⭐ **Launchpad Lab (75min): Route, Price, Prove** — semantic-routing + token-cost + evidence-gate | `PUBLIC` |
-| [**`sovereign-ai-lab`**](https://github.com/jkershawrh/sovereign-ai-lab) | 7-layer sovereign AI reference (TDX proof chain) | `PUBLIC` |
-| `sovereign-ai-101` · `201` · `301` · `401` · `501` | Progressive learning path 101→501 | `PUBLIC` |
+| [**`sovereign-ai-lab`**](https://github.com/jkershawrh/sovereign-ai-lab) | 7-layer reference — *source build for Sovereign AI 101* (TDX proof chain) | `PUBLIC` |
+| `sovereign-ai-101` *(distilled from `sovereign-ai-lab`)* · `201` · `301` · `401` · `501` | Progressive Launchpad Labs 101→501 | `PUBLIC` |
 | `virtualization-ai-foundations` · `201` · `301` · `401` · `501` | Hybrid VM + AI on OpenShift Virtualization + Intel | `PUBLIC` |
 | `agentic-ai-101` · `601` · `agentic-scale-501` | Governed agentic workflows + earned authority | `PUBLIC` |
 | [`intel-xeon6-ai-agent-201`](https://github.com/jkershawrh/intel-xeon6-ai-agent-201) | Xeon 6 201 lab (canonical showroom source) | `PUBLIC` |
 | [`ai-portfolio`](https://github.com/jkershawrh/ai-portfolio) | 8-layer stack map + hyperscaler comparison | `PUBLIC` |
-| `ocp-virt-roadshow-2026-showroom` | OCP Virt roadshow (4.21) | `PUBLIC`+`PRIVATE` |
+| ~~`ocp-virt-roadshow-2026-showroom`~~ | *archived — canonical in `rhpds/ocp-virt-roadshow-2026-showroom`* | `ARCHIVED` |
 
 > All Flightpath repos are tagged `flightpath` + `launchpad-lab` — filter by topic to see just Intel work.
 
