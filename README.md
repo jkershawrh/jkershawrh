@@ -58,7 +58,7 @@
 ---
 
 ### 2 — 🚀 Red Hat AI Quickstarts
-*Atomic. Productized. Published to **[docs.redhat.com/learn/ai-quickstarts](https://www.docs.redhat.com/learn/ai-quickstarts)** via `ai-quickstart-pub`.*
+*Atomic. Productized. Published to **[docs.redhat.com/learn/ai-quickstarts](https://www.docs.redhat.com/learn/ai-quickstarts)** — canonical published versions live at [github.com/rh-ai-quickstart](https://github.com/rh-ai-quickstart). Repos below are the dev/source versions.*
 
 <p>
 
@@ -82,6 +82,7 @@
 | [`solution-advisor-quickstart`](https://github.com/jkershawrh/solution-advisor-quickstart) | Draft retail AI architectures from workload requirements |
 
 **Publisher:** [`ai-quickstart-pub`](https://github.com/jkershawrh/ai-quickstart-pub) · [`quickstart-intake`](https://github.com/jkershawrh/quickstart-intake) · [`quickstart-onboard`](https://github.com/jkershawrh/quickstart-onboard)
+**Canonical:** [github.com/rh-ai-quickstart](https://github.com/rh-ai-quickstart) — published quickstarts | **Dev/source:** repos above in `jkershawrh`
 
 ---
 
