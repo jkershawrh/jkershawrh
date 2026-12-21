@@ -128,8 +128,8 @@
 | :--- | :--- |
 | [`physical-ai-autonomy`](https://github.com/jkershawrh/physical-ai-autonomy) | 🧊 Frozen contracts + acceptance evidence + OpenCode handoff |
 | [`physical-ai-autonomy-impl`](https://github.com/jkershawrh/physical-ai-autonomy-impl) | SIM01 integration (I1-I5 impl) |
-| `abacaba` · `abacaba-autonomy` · `abacaba-cell` | Autonomy SIM family |
-| [`aeris`](https://github.com/jkershawrh/aeris) | Rust aerospace inspection — cinematic robotics + synthetic proof |
+| [`robotics-abacaba`](https://github.com/jkershawrh/robotics-abacaba) · [`robotics-abacaba-autonomy`](https://github.com/jkershawrh/robotics-abacaba-autonomy) · [`robotics-abacaba-cell`](https://github.com/jkershawrh/robotics-abacaba-cell) | Autonomy SIM family *(renamed from `abacaba*`)* |
+| [`robotics-aeris`](https://github.com/jkershawrh/robotics-aeris) | Rust aerospace inspection — cinematic robotics + synthetic proof *(renamed from `aeris`)* |
 | [`evy-aeris-edge-actions`](https://github.com/jkershawrh/evy-aeris-edge-actions) | EVY×AERIS — simulator fault controls + Intel/Red Hat handoff |
 | [`fleet-lifecycle`](https://github.com/jkershawrh/fleet-lifecycle) | Fleet control plane (G0-G6 gates; G3 in eval) |
 | [`from-change-to-work`](https://github.com/jkershawrh/from-change-to-work) | Robotics capability delivery demo + dashboard |
