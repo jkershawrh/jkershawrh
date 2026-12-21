@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" aria-labelledby="t d">
+<title id="t">Research &amp; personal projects</title><desc id="d">Research Spine separates measurement from promotion decisions. Napkin turns a hummed melody into musical material for Ableton Live.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142339"/><stop offset="1" stop-color="#08121f"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#8ba7c9" opacity=".17"/></pattern>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#f4c977"/></marker>
+</defs>
+<rect width="960" height="266" rx="20" fill="url(#bg)"/><rect width="960" height="266" rx="20" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<path transform="translate(30.32 17.32) scale(0.57)" d="M16 2H32M19 2V18L4 42Q3 46 8 46H40Q45 46 44 42L29 18V2M12 29H36M19 37H21M27 24H28" stroke="#f4c977" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="75" y="36" text-anchor="start" fill="#f4c977" font-size="17" font-weight="700" letter-spacing="1.5">RESEARCH   /   RESEARCH SPINE</text>
+<rect x="28" y="57" width="264" height="58" rx="14" fill="#16283e" stroke="#38516e" stroke-width="1.6"/>
+<text x="160" y="94" text-anchor="middle" fill="#f8fbff" font-size="22" font-weight="700" letter-spacing="0">Set criteria</text>
+<path d="M297 86h42" stroke="#f4c977" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="348" y="57" width="264" height="58" rx="14" fill="#16283e" stroke="#38516e" stroke-width="1.6"/>
+<text x="480" y="94" text-anchor="middle" fill="#f8fbff" font-size="22" font-weight="700" letter-spacing="0">Measure results</text>
+<path d="M617 86h42" stroke="#f4c977" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="668" y="57" width="264" height="58" rx="14" fill="#16283e" stroke="#38516e" stroke-width="1.6"/>
+<text x="800" y="94" text-anchor="middle" fill="#f8fbff" font-size="22" font-weight="700" letter-spacing="0">Independent review</text>
+<path transform="translate(30.32 142.32) scale(0.57)" d="M16 37V10L44 3V30M16 18L44 11M16 37A7 6 0 1 1 2 37A7 6 0 1 1 16 37M44 30A7 6 0 1 1 30 30A7 6 0 1 1 44 30" stroke="#f4c977" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="75" y="161" text-anchor="start" fill="#f4c977" font-size="17" font-weight="700" letter-spacing="1.5">PERSONAL   /   NAPKIN</text>
+<rect x="28" y="182" width="264" height="58" rx="14" fill="#16283e" stroke="#38516e" stroke-width="1.6"/>
+<text x="160" y="219" text-anchor="middle" fill="#f8fbff" font-size="22" font-weight="700" letter-spacing="0">Hum a melody</text>
+<path d="M297 211h42" stroke="#f4c977" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="348" y="182" width="264" height="58" rx="14" fill="#16283e" stroke="#38516e" stroke-width="1.6"/>
+<text x="480" y="219" text-anchor="middle" fill="#f8fbff" font-size="22" font-weight="700" letter-spacing="0">Identify the notes</text>
+<path d="M617 211h42" stroke="#f4c977" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="668" y="182" width="264" height="58" rx="14" fill="#16283e" stroke="#38516e" stroke-width="1.6"/>
+<text x="800" y="219" text-anchor="middle" fill="#f8fbff" font-size="22" font-weight="700" letter-spacing="0">Send to Ableton Live</text>
+</g></svg>
